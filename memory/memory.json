@@ -1,0 +1,28 @@
+[
+    {
+        "task": "build a login page using flask",
+        "steps": []
+    },
+    {
+        "task": "build a login page using flask",
+        "steps": [
+            "Set up Flask project",
+            "Create app.py",
+            "Create login route",
+            "Build HTML login form",
+            "Add authentication logic",
+            "Run Flask server"
+        ]
+    },
+    {
+        "task": "build a login page using flask",
+        "steps": [
+            "Set up Flask project",
+            "Create app.py",
+            "Create login route",
+            "Build HTML login form",
+            "Add authentication logic",
+            "Run Flask server"
+        ]
+    }
+]
